@@ -1,7 +1,12 @@
-import type { NextConfig } from "next";
+// next.config.ts
+// Plain JS-compatible config (TypeScript accepts valid JavaScript)
 
-const nextConfig: NextConfig = {
-  /* config options here */
-};
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  // Allow images from any hostname for the sample image
+  images: {
+    remotePatterns: [],
+  },
+}
 
-export default nextConfig;
+export default nextConfig
